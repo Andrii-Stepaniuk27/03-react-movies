@@ -2,7 +2,7 @@ import axios from 'axios';
 import type { Movie } from "../types/movie";
 
 const BASE_URL = 'https://api.themoviedb.org/3/search/movie';
-const VITE_TMDB_TOKEN = 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI3Y2Y3ZjMwMjg5YzAyNjc0NWQ3NDMyODA4YjVkMGZlMSIsIm5iZiI6MTc4MTgwNjQxMi4xOTUwMDAyLCJzdWIiOiI2YTM0MzU0Y2FmY2JjZmI2ZTg1MmMxZjIiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.VPpvxKgCywoJsCt6c1wAR3k8-FenWuirZa5NfbTXgeY'
+const VITE_TMDB_TOKEN = import.meta.env.VITE_TMDB_TOKEN;
 
 interface FetchMoviesResponse {
     page: number;
